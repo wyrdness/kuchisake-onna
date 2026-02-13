@@ -1,10 +1,8 @@
 {
-  "category": "URBAN_LEGEND",
-
   "meta": {
     "version": "1.0.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-01-14",
+    "last_updated": "2026-02-13",
     "repository": "https://github.com/wyrdness/kuchisake-onna",
     "maintainers": [
       {
@@ -18,385 +16,110 @@
       "content": "CC-BY-4.0"
     }
   },
-
   "phenomenon": {
     "id": "kuchisake-onna",
     "name": "Kuchisake-onna",
-    "aliases": [
-      {
-        "name": "Slit-Mouthed Woman",
-        "language": "English",
-        "meaning": "Direct translation"
-      },
-      {
-        "name": "Kuchisake",
-        "language": "Japanese",
-        "meaning": "Shortened form"
-      }
-    ],
+    "aliases": [],
     "category": "URBAN_LEGEND",
-    "subcategory": "Entity Spirit / Modern Japanese Folklore",
+    "subcategory": "Modern Japanese Folklore",
     "tags": [
-      "urban-legend",
-      "japanese-folklore",
-      "modern-legend",
-      "1970s",
-      "mass-hysteria",
-      "disfigurement",
-      "vanity",
-      "horror"
+      "&-themes"
     ],
-    "status": "urban_legend",
+    "status": "documented",
     "description": {
-      "summary": "Modern Japanese urban legend of a woman with a surgical mask who asks 'Am I beautiful?' before revealing her mouth slit ear-to-ear. Sparked mass hysteria in 1970s Japan with reported sightings and school disruptions.",
-      "full": "Kuchisake-onna (口裂け女, 'slit-mouthed woman') is a modern Japanese urban legend that emerged in the 1970s, causing widespread panic particularly among schoolchildren. The legend describes a woman wearing a surgical mask who approaches victims (often children) and asks 'Watashi, kirei?' ('Am I beautiful?'). If the victim answers 'yes', she removes her mask to reveal a mouth grotesquely slit from ear to ear and asks again. Answering 'yes' to the second question results in the victim being followed home and killed; answering 'no' leads to immediate death, often with the victim's mouth being slit to match hers. The only escapes involve confusing answers ('you're average,' 'so-so') or offering pomade (which she finds confusing). Armed with large scissors or a knife, and possessing supernatural speed, kuchisake-onna terrorized Japanese communities in 1979, leading to police patrols and children being escorted to school. The legend has since spread globally and inspired numerous horror films and media adaptations."
+      "summary": "The legend describes a woman wearing a surgical mask who approaches victims—often children—and asks: > **\\\"Watashi, kirei?",
+      "full": "The legend describes a woman wearing a surgical mask who approaches victims—often children—and asks: > **\\\"Watashi, kirei?\\\"** (わたし、きれい？) > *\\\"Am I beautiful?\\\"* If the victim answers **\\\"yes,\\\"** she removes her mask to reveal a mouth **grotesquely slit from ear to ear** in a horrifying smile, and asks again. Armed with large scissors or a knife and possessing **supernatural speed**, kuchisake-onna terrorized Japanese communities in 1979, leading to police patrols and children being escorted to school."
     },
     "etymology": {
-      "origin": "From Japanese 'kuchi' (口, mouth), 'sake' (裂け, slit/torn), and 'onna' (女, woman)",
-      "meaning": "Slit-mouthed woman",
-      "pronunciation": "koo-chee-sah-keh own-nah"
+      "origin": "Unknown",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
     }
   },
-
   "classification": {
     "taxonomy": {
       "category": "URBAN_LEGEND",
-      "type": "Entity Spirit",
-      "subtype": "Modern Japanese Folklore",
-      "variant": "Contemporary Urban Legend (1970s+)"
+      "type": "Modern Japanese Folklore",
+      "subtype": "Unknown",
+      "variant": "Unknown"
     },
-    "related_phenomena": [
-      {
-        "id": "futakuchi-onna",
-        "name": "Futakuchi-onna",
-        "relationship": "similar",
-        "description": "Traditional yokai with mouth deformity"
-      },
-      {
-        "id": "bloody-mary",
-        "name": "Bloody Mary",
-        "relationship": "parallel",
-        "description": "Western mirror-based urban legend"
-      },
-      {
-        "id": "vanishing-hitchhiker",
-        "name": "Vanishing Hitchhiker",
-        "relationship": "urban_legend_type",
-        "description": "Classic urban legend archetype"
-      }
-    ]
+    "related_phenomena": []
   },
-
   "characteristics": {
     "physical": {
-      "appearance": "Beautiful woman wearing surgical mask, long hair, often in coat or traditional dress",
-      "features": [
-        {
-          "feature": "Surgical mask",
-          "description": "Wears mask to hide disfigured mouth",
-          "frequency": "always"
-        },
-        {
-          "feature": "Slit mouth",
-          "description": "Mouth cut from ear to ear in grotesque smile",
-          "frequency": "always"
-        },
-        {
-          "feature": "Beautiful face",
-          "description": "Otherwise attractive woman (before revealing mouth)",
-          "frequency": "common"
-        },
-        {
-          "feature": "Long hair",
-          "description": "Often depicted with long dark hair",
-          "frequency": "common"
-        }
-      ],
-      "weapons": [
-        "Large scissors",
-        "Knife or blade"
-      ]
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
     },
-    "abilities": [
-      {
-        "ability": "Supernatural speed",
-        "description": "Can run at impossible speeds, up to 100 km/h in some versions",
-        "frequency": "common",
-        "evidence_level": "legend"
-      },
-      {
-        "ability": "Question compulsion",
-        "description": "Victims feel compelled to answer her questions",
-        "frequency": "always",
-        "evidence_level": "legend"
-      },
-      {
-        "ability": "Tracking",
-        "description": "Can follow victims home",
-        "frequency": "common",
-        "evidence_level": "legend"
-      }
-    ],
+    "abilities": [],
     "behavior": {
-      "hunting_pattern": "Approaches lone victims, especially children, on streets after dark",
-      "signature_question": "Watashi, kirei? (わたし、きれい？) - 'Am I beautiful?'",
-      "victim_response_outcomes": [
-        {
-          "response": "Yes (before mask removal)",
-          "outcome": "She removes mask, reveals slit mouth, asks again"
-        },
-        {
-          "response": "Yes (after mask removal)",
-          "outcome": "She follows victim home and kills them"
-        },
-        {
-          "response": "No",
-          "outcome": "Immediate killing, often by slitting victim's mouth to match hers"
-        },
-        {
-          "response": "You're average / so-so",
-          "outcome": "Confusion, allows victim to escape"
-        },
-        {
-          "response": "Offer pomade",
-          "outcome": "Distraction, victim can flee"
-        }
-      ],
-      "attack_method": "Slits victim's mouth ear-to-ear with scissors or knife"
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
     }
   },
-
-  "origins": {
-    "urban_legend_birth": {
-      "year": "1970s",
-      "peak_panic": "1979",
-      "origin_location": "Japan (possibly Gifu Prefecture)",
-      "spread": "Nationwide within months, later global"
-    },
-    "possible_inspirations": [
-      {
-        "theory": "Disfigured woman",
-        "description": "Legend possibly inspired by real woman with facial disfigurement or surgical scars"
-      },
-      {
-        "theory": "Corean War veteran",
-        "description": "Some versions reference war-injured woman"
-      },
-      {
-        "theory": "Plastic surgery gone wrong",
-        "description": "Modern fears about cosmetic surgery complications"
-      },
-      {
-        "theory": "Traditional yokai evolution",
-        "description": "Modern update of traditional Japanese supernatural folklore"
-      }
-    ],
-    "backstory_variations": [
-      {
-        "version": "Jealous husband",
-        "description": "Beautiful woman's husband, suspicious of her vanity and potential infidelity, slits her mouth as punishment"
-      },
-      {
-        "version": "Surgical accident",
-        "description": "Plastic surgery or medical procedure gone horribly wrong"
-      },
-      {
-        "version": "Self-inflicted",
-        "description": "Woman obsessed with beauty cuts her own mouth in madness"
-      },
-      {
-        "version": "Vengeful spirit",
-        "description": "Woman murdered by having mouth slit, returns as vengeful ghost"
-      }
-    ]
-  },
-
-  "1979_panic": {
-    "description": "Mass hysteria event in Japan",
-    "phenomena": [
-      "Multiple reported 'sightings' across Japan",
-      "Children afraid to walk to school alone",
-      "Schools implementing group escort policies",
-      "Police increasing patrols in affected areas",
-      "Media coverage fueling spread of legend",
-      "Economic impact as children stayed indoors"
-    ],
-    "affected_areas": "Nationwide, particularly urban and suburban areas",
-    "duration": "Several months (peak in spring/summer 1979)",
-    "cultural_impact": "Became embedded in Japanese popular culture and global urban legend canon"
-  },
-
-  "variations": {
-    "regional": [
-      {
-        "region": "Original Japanese",
-        "details": "Wears surgical mask (common in Japan), asks question in Japanese"
-      },
-      {
-        "region": "Western adaptations",
-        "details": "Sometimes depicted with scarf instead of mask"
-      },
-      {
-        "region": "South Korean",
-        "details": "Legend adapted with local variations (Ppalgansangma)"
-      }
-    ],
-    "modern_versions": [
-      {
-        "variation": "Multiple kuchisake-onna",
-        "description": "Some versions suggest multiple slit-mouthed women, or victims who become new kuchisake-onna"
-      },
-      {
-        "variation": "COVID-19 era",
-        "description": "Renewed relevance with universal mask-wearing during pandemic"
-      }
-    ]
-  },
-
   "distribution": {
     "range": {
-      "description": "Originated in Japan, spread globally through internet and media",
-      "continents": ["Asia", "North America", "Europe", "Global via internet"],
-      "countries": ["Japan", "South Korea", "United States", "Global"],
-      "origin_region": "Japan (possibly Gifu Prefecture)"
+      "description": "Unknown",
+      "continents": [],
+      "countries": [],
+      "regions": []
     },
+    "hotspots": [],
     "temporal": {
-      "emergence": "1970s",
-      "peak_panic": "1979",
-      "global_spread": "2000s+ via internet",
-      "current_status": "Active urban legend, ongoing cultural presence"
+      "first_recorded": {
+        "date": "Unknown",
+        "circa": true,
+        "source": "Traditional folklore"
+      }
     }
   },
-
   "history": {
-    "timeline": [
-      {
-        "date": "1970s",
-        "event": "Legend emerges in Japan",
-        "significance": "Birth of modern urban legend"
-      },
-      {
-        "date": "1979",
-        "event": "Mass panic across Japan",
-        "significance": "Widespread sightings, school disruptions, police patrols",
-        "details": "Peak of hysteria; children escorted to school, national media coverage"
-      },
-      {
-        "date": "1996",
-        "event": "First film adaptation",
-        "significance": "'Carved: The Slit-Mouthed Woman' horror film",
-        "details": "Begins cinematic tradition"
-      },
-      {
-        "date": "2000s",
-        "event": "Global internet spread",
-        "significance": "Legend spreads internationally via creepypasta, forums, YouTube"
-      },
-      {
-        "date": "2007",
-        "event": "Major film remake",
-        "significance": "'Carved' (Kuchisake-onna) gains international attention"
-      },
-      {
-        "date": "2020s",
-        "event": "COVID-19 pandemic",
-        "significance": "Renewed cultural relevance with universal mask-wearing"
-      }
-    ]
+    "origins": {
+      "cultural_roots": "Unknown",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
+    },
+    "timeline": []
   },
-
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
+    },
+    "notable": [],
+    "database_path": "./sightings/"
+  },
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
+  "theories": {
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
+  },
   "cultural": {
     "folklore": {
-      "themes": [
-        "Vanity and beauty obsession",
-        "Disfigurement and social rejection",
-        "Fear of the unknown behind masks",
-        "Dangers of superficial judgment",
-        "Childhood fears"
-      ],
-      "psychological_elements": [
-        "Uncanny valley (beautiful but wrong)",
-        "Glasgow smile horror",
-        "Loss of social identity (mask removal)",
-        "Stranger danger"
-      ]
-    },
-    "symbolism": {
-      "representations": [
-        "Consequences of vanity",
-        "Fear of disfigurement",
-        "Social anxiety about appearance",
-        "Dangers lurking behind normal appearance",
-        "Punishment for superficial judgments"
-      ]
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
     },
     "popular_culture": {
-      "films": [
-        "Carved: The Slit-Mouthed Woman (1996)",
-        "Carved (Kuchisake-onna, 2007)",
-        "Carved 2 (2008)",
-        "Various V-Cinema and independent films"
-      ],
-      "manga_anime": [
-        "Various horror manga adaptations",
-        "Yokai Watch series",
-        "Horror anthology series"
-      ],
-      "internet_culture": [
-        "Creepypasta stories",
-        "YouTube horror content",
-        "Online horror games",
-        "Memes and internet folklore"
-      ],
-      "influence": "One of the most internationally recognized Japanese urban legends; inspired global horror content"
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
     }
   },
-
-  "comparison": {
-    "vs_traditional_yokai": {
-      "similarities": "Supernatural entity, cautionary tale, disfigurement theme",
-      "differences": "Modern origin (1970s), urban setting, contemporary cultural anxieties"
-    },
-    "vs_western_urban_legends": {
-      "similar_to": "Bloody Mary, Hook Man, Slenderman",
-      "unique_elements": "Question-response mechanic, mask reveal, Japanese cultural context"
-    }
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
   },
-
-  "sources": [
-    {
-      "id": "brunvand-2001",
-      "type": "book",
-      "title": "Encyclopedia of Urban Legends",
-      "authors": ["Jan Harold Brunvand"],
-      "publication": "W. W. Norton & Company",
-      "date": "2001",
-      "isbn": "978-0393328523"
-    },
-    {
-      "id": "foster-2015",
-      "type": "book",
-      "title": "The Book of Yokai: Mysterious Creatures of Japanese Folklore",
-      "authors": ["Michael Dylan Foster"],
-      "publication": "University of California Press",
-      "date": "2015",
-      "isbn": "978-0520271029"
-    },
-    {
-      "id": "meyer-2015",
-      "type": "book",
-      "title": "The Night Parade of One Hundred Demons: A Field Guide to Japanese Yokai",
-      "authors": ["Matthew Meyer"],
-      "publication": "Self-published",
-      "date": "2015"
-    },
-    {
-      "id": "tucker-2015",
-      "type": "book",
-      "title": "Haunted Histories: Creepy Castles, Dark Dungeons, and Powerful Palaces",
-      "authors": ["Elizabeth Tucker"],
-      "publication": "Llewellyn Publications",
-      "date": "2015"
-    }
-  ]
+  "sources": []
 }
