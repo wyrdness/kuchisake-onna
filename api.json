@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/kuchisake-onna",
     "maintainers": [
       {
@@ -16,110 +16,297 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "kuchisake-onna",
     "name": "Kuchisake-onna",
-    "aliases": [],
-    "category": "URBAN_LEGEND",
-    "subcategory": "Modern Japanese Folklore",
-    "tags": [
-      "&-themes"
+    "aliases": [
+      { "name": "Slit-Mouthed Woman", "language": "English" },
+      { "name": "口裂け女", "language": "Japanese", "meaning": "slit-mouthed woman" }
     ],
-    "status": "documented",
+    "category": "URBAN_LEGEND",
+    "subcategory": "Yōkai / vengeful spirit (onryō) urban legend",
+    "tags": [
+      "japan",
+      "urban-legend",
+      "yokai",
+      "onryo",
+      "1979-panic",
+      "slit-mouth",
+      "scissors",
+      "schoolchildren"
+    ],
+    "status": "active",
     "description": {
-      "summary": "The legend describes a woman wearing a surgical mask who approaches victims—often children—and asks: > **\\\"Watashi, kirei?",
-      "full": "The legend describes a woman wearing a surgical mask who approaches victims—often children—and asks: > **\\\"Watashi, kirei?\\\"** (わたし、きれい？) > *\\\"Am I beautiful?\\\"* If the victim answers **\\\"yes,\\\"** she removes her mask to reveal a mouth **grotesquely slit from ear to ear** in a horrifying smile, and asks again. Armed with large scissors or a knife and possessing **supernatural speed**, kuchisake-onna terrorized Japanese communities in 1979, leading to police patrols and children being escorted to school."
+      "summary": "A malevolent female figure of Japanese urban legend who covers her mouth with a surgical mask and asks 'Am I beautiful?' before revealing a mouth slit ear-to-ear. The modern legend caused a documented school-route panic across Japan in 1979.",
+      "full": "Kuchisake-onna ('slit-mouthed woman') is a malevolent figure of modern Japanese urban legend, classified by folklorist and manga artist Shigeru Mizuki as a yōkai and described as the onryō (vengeful spirit) of a woman whose mouth was slit from ear to ear. She typically appears at night to lone walkers — most often schoolchildren — wearing a surgical mask, hand fan or handkerchief over her face. She asks 'Watashi, kirei?' ('Am I beautiful?'); on receiving an answer she reveals her mutilated mouth and asks again. Depending on the response and the local variant, she either kills the victim with scissors, knife or other sharp implement, or cuts the victim's mouth to match her own. The legend draws on older Edo-period (17th–19th century) folk traditions, but the modern story crystallised in Gifu Prefecture in late 1978 and spread nationally through 1979 newspaper coverage, producing a school-route panic in which children walked home in adult-escorted groups."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Japanese 口裂け女 kuchi-sake-onna, literally 'mouth-slit woman'",
+      "meaning": "'Slit-mouthed woman'",
+      "first_use": "Recorded in modern form from late 1978; subsequently catalogued as a yōkai by Shigeru Mizuki."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "URBAN_LEGEND",
-      "type": "Modern Japanese Folklore",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Vengeful spirit",
+      "subtype": "Onryō / yōkai",
+      "variant": "Japanese (post-1978)"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "teke-teke", "name": "Teke Teke", "relationship": "similar", "description": "Japanese urban-legend onryō without a lower body" },
+      { "id": "ouni", "name": "Ouni", "relationship": "similar", "description": "Japanese yōkai with a face torn from mouth to ear" },
+      { "id": "hanako-san", "name": "Hanako-san", "relationship": "related", "description": "Japanese school-toilet ghost urban legend" },
+      { "id": "onryo", "name": "Onryō", "relationship": "superset", "description": "Generic class of vengeful Japanese spirits" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "height": { "min": 1.75, "max": 1.80, "unit": "meters", "confidence": "low" },
+      "coloration": ["pale skin", "long black hair"],
+      "features": [
+        { "feature": "Mouth slit from ear to ear", "description": "Defining feature: a Glasgow-smile-type wound running across the cheeks, hidden in public by a surgical mask, hand fan or handkerchief", "frequency": "always" },
+        { "feature": "Concealing mask", "description": "Most often a surgical mask; in older variants a hand fan or handkerchief", "frequency": "always" },
+        { "feature": "Long straight black hair", "description": "Standard Japanese onryō presentation: long black hair, pale skin", "frequency": "common" },
+        { "feature": "Sharp implement", "description": "Carries scissors, a knife, sickle, machete or similar weapon", "frequency": "always" }
+      ],
+      "morphology": "Presents as a tall, conventionally beautiful woman until the mask is removed, at which point the slit mouth is revealed."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Supernatural speed", "description": "Reported to outrun anyone she chases, making escape nearly impossible without a verbal trick", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "The 'Am I beautiful?' encounter script", "description": "Approaches lone walkers, asks 'Watashi, kirei?' and acts on the answer: a confident 'yes' is followed by removal of the mask and a repeated question; 'no' invites lethal attack; a hesitant 'yes' results in the victim's mouth being cut", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Distractable by candy or 'pomade'", "description": "Folkloric escape tricks include offering bekko-ame caramel candy, throwing money, or repeating the word 'pomade' (said to be a substance she fears)", "frequency": "common", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "aggressive",
+      "social_structure": "solitary",
+      "habitat_preference": ["suburban streets", "school routes", "alleyways", "rural roads at dusk"],
+      "diet": "Not described as feeding; motive is vengeance / mutilation rather than predation",
+      "patterns": [
+        "Targets lone walkers, especially children",
+        "Active at twilight and after dark",
+        "Initiates contact with the verbal challenge",
+        "Avoidable through specific verbal responses or distractions"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Originated in Gifu Prefecture, Japan, in late 1978 and spread nationally through Japan in 1979. Subsequent transmission carried the legend to South Korea and into the worldwide horror-media imaginary.",
+      "continents": ["Asia"],
+      "countries": ["Japan", "South Korea"],
+      "regions": ["Gifu Prefecture", "Kanto", "Kansai", "nationwide Japan"]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Gifu Prefecture",
+        "location": {
+          "description": "Rural and suburban Gifu, Japan",
+          "country": "Japan",
+          "region": "Gifu Prefecture"
+        },
+        "peak_period": "1978–1979",
+        "notes": "Origin point of the modern legend. The Gifu Nichi Nichi Shinbun published an article on 26 January 1979 that helped seed nationwide rumour."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "1978-12",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Late-1978 rumours circulating in Gifu Prefecture; first documented in Japanese newspapers in early 1979."
+      },
+      "peak_activity_periods": [
+        { "period": "1979", "description": "Nationwide Kuchisake-onna panic in Japan, with documented adult escorts on school routes." },
+        { "period": "2004", "description": "Reported revival of the legend in South Korea." },
+        { "period": "2007–2012", "description": "Wave of Japanese horror films featuring Kuchisake-onna as the central figure." }
+      ],
+      "seasonal_patterns": "Original 1979 panic peaked in spring and summer."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "The figure draws on older Edo-period (17th–19th century) Japanese folk traditions of mutilated and vengeful women, but is most accurately described as a modern urban legend produced in late 20th-century Japan.",
+      "earliest_accounts": "Late 1978: a rumour in Gifu Prefecture about an old woman in the town of Yaotsu seeing a mask-wearing woman with a slit mouth.",
+      "folklore_connections": "Sits within the broader yōkai/onryō tradition of vengeful women (e.g. Oiwa, Okiku) and modern child-targeted urban legends such as Teke Teke and Hanako-san."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1978-12-01", "event": "Rumour begins circulating in Gifu Prefecture about a slit-mouthed woman appearing on school routes", "significance": "Origin of the modern Kuchisake-onna legend", "source": "Wikipedia: Kuchisake-onna" },
+      { "date": "1979-01-26", "event": "Gifu Nichi Nichi Shinbun publishes an article on the slit-mouthed woman", "significance": "First documented newspaper coverage", "source": "Wikipedia: Kuchisake-onna" },
+      { "date": "1979-03-23", "event": "Weekly magazine Shukan Asahi runs a feature on the legend", "significance": "Nationwide diffusion in mass media", "source": "Wikipedia: Kuchisake-onna" },
+      { "date": "1979-04-05", "event": "Weekly magazine Shukan Shincho runs a Kuchisake-onna feature", "significance": "Continued media amplification at the peak of the panic", "source": "Wikipedia: Kuchisake-onna" },
+      { "date": "1979-06-01", "event": "Peak of the Kuchisake-onna panic; Japanese schools and parents organise escorted walking groups", "significance": "Documented behavioural impact on Japanese society", "source": "Wikipedia: Kuchisake-onna" },
+      { "date": "2004-01-01", "event": "Reported revival of the legend in South Korea", "significance": "Cross-border transmission of the modern legend", "source": "Wikipedia: Kuchisake-onna" },
+      { "date": "2007-01-01", "event": "Release of Japanese horror film 'Carved: The Slit-Mouthed Woman' (Kuchisake-onna), directed by Kōji Shiraishi", "significance": "First major theatrical Kuchisake-onna film since the panic era", "source": "Wikipedia: Kuchisake-onna" }
+    ],
+    "modern_era": "Since the 1979 panic, Kuchisake-onna has become a stable feature of Japanese horror media, with a long line of films, manga and video-game appearances and continuing schoolyard repetition. Outbreaks of fresh rumour periodically recur, including the 2004 South Korean wave."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "1978", "latest": "2004" }
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "kuchisake-onna-sighting-1978-yaotsu",
+        "name": "Yaotsu rumour, Gifu Prefecture",
+        "date": { "value": "1978-12-01", "precision": "approximate" },
+        "location": {
+          "description": "Town of Yaotsu, Gifu Prefecture",
+          "country": "Japan",
+          "region": "Gifu Prefecture",
+          "locality": "Yaotsu"
+        },
+        "witnesses": { "count": 1, "types": ["Local farming-family elder (per 1979 newspaper account)"], "credibility_factors": ["Reported in local Japanese press at the time"] },
+        "description": "A rumour from a farming family in Yaotsu, Gifu Prefecture, described an elderly woman seeing a young woman with a slit mouth standing in the corner of the garden. The local newspaper printed the account, and the legend spread through schoolchildren in the area before crossing the prefecture and the country.",
+        "credibility": { "rating": "low", "factors": ["Hearsay, no physical evidence", "Origin of an explicitly memetic legend"], "notes": "Earliest documented seed of the modern Kuchisake-onna legend." },
+        "sources": ["Wikipedia: Kuchisake-onna"],
+        "featured": true
+      },
+      {
+        "id": "kuchisake-onna-sighting-1979-japan-panic",
+        "name": "Nationwide Japanese school-route panic",
+        "date": { "value": "1979-06-01", "precision": "approximate" },
+        "location": {
+          "description": "Across Japan, with concentration in Gifu, Aichi and surrounding prefectures",
+          "country": "Japan",
+          "region": "nationwide"
+        },
+        "witnesses": { "count": 0, "types": ["Parents", "Schools", "Local police"], "credibility_factors": ["Documented adult-escort behaviour on school routes", "Coverage in major weekly magazines (Shukan Asahi, Shukan Shincho)"] },
+        "description": "Through spring and early summer 1979, rumours of Kuchisake-onna sightings spread through Japan, generating sufficient public alarm that children were widely accompanied to and from school by adults. The rumours were treated by Japanese newspapers as a social phenomenon rather than a documented stalker.",
+        "credibility": { "rating": "unverified", "factors": ["No identified person matching the description was found", "Behaviour of population is the documented part"], "notes": "Classic case of an urban legend producing measurable real-world behaviour." },
+        "sources": ["Wikipedia: Kuchisake-onna"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "kuchisake-onna-evidence-1979-press",
+        "type": "press archive",
+        "name": "1979 Japanese newspaper and magazine coverage",
+        "date": "1979",
+        "description": "Articles in Gifu Nichi Nichi Shinbun (26 Jan 1979), Shukan Asahi (23 Mar 1979) and Shukan Shincho (5 Apr 1979) documenting the spread of the Kuchisake-onna rumour and the nationwide panic.",
+        "status": "verified",
+        "analysis": "These press accounts are the primary contemporary documentation of the 1979 panic and the cornerstone of subsequent academic discussion.",
+        "source": "Wikipedia: Kuchisake-onna"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Onryō / yōkai interpretation",
+        "description": "Kuchisake-onna is the vengeful spirit of a woman who was disfigured in life — by a jealous attacker, by a samurai husband, or in a botched cosmetic procedure — and who returns to mutilate the living.",
+        "proponents": ["Shigeru Mizuki (yōkai cataloguer)"],
+        "evidence_cited": ["Continuity with onryō tradition", "Standard yōkai presentation features (long black hair, pale skin)"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Modern urban legend / mass-rumour explanation",
+        "description": "The phenomenon is a 1978–1979 urban legend that grew through schoolyard transmission and amplification in Japanese newspapers and weekly magazines, with no evidence of an actual stalker. The 'sightings' constitute a documented case of media-driven moral panic targeting child safety.",
+        "proponents": ["Folklorists studying modern Japanese urban legends"],
+        "evidence_cited": ["Traceable origin in Gifu Prefecture in late 1978", "Documented spread through specific newspaper articles in 1979", "Absence of any identified perpetrator despite nationwide attention"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Modern Japanese schoolyard urban legends (gakkō no kaidan)",
+        "Onryō / yōkai tradition"
+      ],
+      "stories": [
+        "Yaotsu garden encounter (December 1978)",
+        "Variants in which Kuchisake-onna's mouth was slit by a jealous sister, a samurai husband, or a cosmetic-surgery accident"
+      ],
+      "beliefs": "Treated as a cautionary urban legend rather than a religious belief; remains a stock figure of Japanese horror and a common reference in schoolyard storytelling."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "Mama wa Kuchisake-onna and Kuchisake-onna Densetsu — Kanako Inuki (manga, Suspense & Horror magazine)",
+        "Even If You Slit My Mouth — Akari Kajimoto (manga)"
+      ],
+      "film_tv": [
+        "Pom Poko (Studio Ghibli, 1994) — cameo",
+        "Kuchisake-onna (1996, dir. Teruyoshi Ishii)",
+        "Carved: The Slit-Mouthed Woman / Kuchisake-onna (2007, dir. Kōji Shiraishi)",
+        "Carved 2: The Scissors Massacre (2008)",
+        "The Slit-Mouthed Woman 0: The Beginning (2008)",
+        "Kuchisake-onna Returns (2012)",
+        "Kowasugi File 01: Operation Capture the Slit-Mouthed Woman (2012)",
+        "Constantine (US TV, 2014) — episode 'Danse Vaudou'"
+      ],
+      "games": [
+        "World of Horror — 'Scissor Woman' enemy",
+        "Ghostwire: Tokyo — Kuchisake-onna-style enemy"
+      ],
+      "music": [],
+      "other": [
+        "Recurring figure in Japanese schoolyard storytelling",
+        "Shorthand for Japanese horror tropes in international media"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Shigeru Mizuki", "affiliation": "Independent (manga and yōkai studies)", "contribution": "Catalogued Kuchisake-onna as a yōkai in his encyclopedias of Japanese supernatural beings", "period": "post-1979" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "No formal research; the legend is studied chiefly by folklorists of modern Japanese urban legends and by media historians of the 1979 panic."
   },
-  "sources": []
+
+  "sources": [
+    {
+      "id": "wikipedia-kuchisake-onna",
+      "type": "website",
+      "title": "Kuchisake-onna",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kuchisake-onna",
+      "accessed": "2026-05-07"
+    },
+    {
+      "id": "gifu-nichi-nichi-1979",
+      "type": "news",
+      "title": "Article on the Kuchisake-onna rumour",
+      "publication": "Gifu Nichi Nichi Shinbun",
+      "date": "1979-01-26"
+    },
+    {
+      "id": "shukan-asahi-1979",
+      "type": "news",
+      "title": "Feature on the slit-mouthed woman rumour",
+      "publication": "Shukan Asahi",
+      "date": "1979-03-23"
+    },
+    {
+      "id": "shukan-shincho-1979",
+      "type": "news",
+      "title": "Feature on the slit-mouthed woman rumour",
+      "publication": "Shukan Shincho",
+      "date": "1979-04-05"
+    }
+  ]
 }

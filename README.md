@@ -1,375 +1,189 @@
 # Kuchisake-onna
 
-> *"Watashi, kirei?" — "Am I beautiful?"*
+> A malevolent female figure of Japanese urban legend who covers her mouth with a surgical mask and asks 'Am I beautiful?' before revealing a mouth slit ear-to-ear. The modern legend caused a documented school-route panic across Japan in 1979.
 
-[![API Version](https://img.shields.io/badge/api-v1.0.0-blue)]()
-[![Last Updated](https://img.shields.io/badge/updated-2026--01--14-green)]()
-[![Status](https://img.shields.io/badge/status-urban__legend-red)]()
+[![API Version](https://img.shields.io/badge/api-v1.1.0-blue)]() [![Last Updated](https://img.shields.io/badge/updated-2026-05-07-green)]() [![Sightings](https://img.shields.io/badge/sightings-0-orange)]() ![Status](https://img.shields.io/badge/status-active-blue)
 
 ---
-
 ## Quick Reference
 
 | Property | Value |
-|----------|-------|
+|---|---|
 | **ID** | `kuchisake-onna` |
-| **Category** | URBAN_LEGEND / ENTITY_SPIRIT |
-| **Classification** | Modern Japanese Folklore |
-| **First Recorded** | 1970s |
-| **Peak Activity** | 1979 (mass panic) |
-| **Primary Region** | Japan (now global) |
-| **Status** | Active urban legend |
+| **Category** | URBAN_LEGEND |
+| **Subcategory** | Yōkai / vengeful spirit (onryō) urban legend |
+| **First recorded** | 1978-12-01 |
+| **Primary range** | Originated in Gifu Prefecture, Japan, in late 1978 and spread nationally through Japan in 1979 |
+| **Status** | active |
 
 ---
-
 ## Overview
 
-**Kuchisake-onna** (口裂け女, "slit-mouthed woman") is a modern Japanese urban legend that emerged in the 1970s, causing widespread panic particularly among schoolchildren in **1979**.
+Kuchisake-onna ('slit-mouthed woman') is a malevolent figure of modern Japanese urban legend, classified by folklorist and manga artist Shigeru Mizuki as a yōkai and described as the onryō (vengeful spirit) of a woman whose mouth was slit from ear to ear. She typically appears at night to lone walkers — most often schoolchildren — wearing a surgical mask, hand fan or handkerchief over her face. She asks 'Watashi, kirei?' ('Am I beautiful?'); on receiving an answer she reveals her mutilated mouth and asks again. Depending on the response and the local variant, she either kills the victim with scissors, knife or other sharp implement, or cuts the victim's mouth to match her own. The legend draws on older Edo-period (17th–19th century) folk traditions, but the modern story crystallised in Gifu Prefecture in late 1978 and spread nationally through 1979 newspaper coverage, producing a school-route panic in which children walked home in adult-escorted groups.
 
-The legend describes a woman wearing a surgical mask who approaches victims—often children—and asks:
+---
+## Names & Aliases
 
-> **"Watashi, kirei?"** (わたし、きれい？)
-> *"Am I beautiful?"*
+| Name | Origin | Meaning |
+|---|---|---|
+| Slit-Mouthed Woman | English |  |
+| 口裂け女 | Japanese | slit-mouthed woman |
 
-If the victim answers **"yes,"** she removes her mask to reveal a mouth **grotesquely slit from ear to ear** in a horrifying smile, and asks again.
+## Etymology
 
-- Answer **"yes" again** → She follows you home and kills you
-- Answer **"no"** → Immediate death, often by slitting your mouth to match hers
-- Answer **"you're average"** or **"so-so"** → Confusion, allows escape
-- **Offer pomade** → Distraction, chance to flee
+- **Origin**: Japanese 口裂け女 kuchi-sake-onna, literally 'mouth-slit woman'
+- **Meaning**: 'Slit-mouthed woman'
+- **First use**: Recorded in modern form from late 1978; subsequently catalogued as a yōkai by Shigeru Mizuki.
 
-Armed with large scissors or a knife and possessing **supernatural speed**, kuchisake-onna terrorized Japanese communities in 1979, leading to police patrols and children being escorted to school.
+---
+## Related Phenomena
+
+- [Teke Teke](../teke-teke/) — _similar_: Japanese urban-legend onryō without a lower body
+- [Ouni](../ouni/) — _similar_: Japanese yōkai with a face torn from mouth to ear
+- [Hanako-san](../hanako-san/) — _related_: Japanese school-toilet ghost urban legend
+- [Onryō](../onryo/) — _superset_: Generic class of vengeful Japanese spirits
+
+---
+## Physical Description
+
+- **Height**: 1.75–1.8 meters _(low confidence)_
+- **Coloration**: pale skin, long black hair
+- **Morphology**: Presents as a tall, conventionally beautiful woman until the mask is removed, at which point the slit mouth is revealed.
+
+### Features
+
+| Feature | Description | Frequency |
+|---|---|---|
+| Mouth slit from ear to ear | Defining feature: a Glasgow-smile-type wound running across the cheeks, hidden in public by a surgical mask, hand fan or handkerchief | always |
+| Concealing mask | Most often a surgical mask; in older variants a hand fan or handkerchief | always |
+| Long straight black hair | Standard Japanese onryō presentation: long black hair, pale skin | common |
+| Sharp implement | Carries scissors, a knife, sickle, machete or similar weapon | always |
+
+## Reported Abilities
+
+| Ability | Description | Frequency | Evidence |
+|---|---|---|---|
+| Supernatural speed | Reported to outrun anyone she chases, making escape nearly impossible without a verbal trick | always | folklore |
+| The 'Am I beautiful?' encounter script | Approaches lone walkers, asks 'Watashi, kirei?' and acts on the answer: a confident 'yes' is followed by removal of the mask and a repeated question; 'no' invites lethal attack; a hesitant 'yes' results in the victim's mouth being cut | always | folklore |
+| Distractable by candy or 'pomade' | Folkloric escape tricks include offering bekko-ame caramel candy, throwing money, or repeating the word 'pomade' (said to be a substance she fears) | common | folklore |
+
+## Behavior
+
+- **Activity**: nocturnal
+- **Disposition**: aggressive
+- **Social structure**: solitary
+- **Habitat**: suburban streets, school routes, alleyways, rural roads at dusk
+- **Diet**: Not described as feeding; motive is vengeance / mutilation rather than predation
+
+---
+## Distribution
+
+Originated in Gifu Prefecture, Japan, in late 1978 and spread nationally through Japan in 1979. Subsequent transmission carried the legend to South Korea and into the worldwide horror-media imaginary.
+
+### Hotspots
+
+| Location | Region | Sightings | Peak |
+|---|---|---|---|
+| Gifu Prefecture | Gifu Prefecture, Japan |  | 1978–1979 |
+
+---
+## Historical Timeline
+
+| Date | Event | Significance |
+|---|---|---|
+| 1978-12-01 | Rumour begins circulating in Gifu Prefecture about a slit-mouthed woman appearing on school routes | Origin of the modern Kuchisake-onna legend |
+| 1979-01-26 | Gifu Nichi Nichi Shinbun publishes an article on the slit-mouthed woman | First documented newspaper coverage |
+| 1979-03-23 | Weekly magazine Shukan Asahi runs a feature on the legend | Nationwide diffusion in mass media |
+| 1979-04-05 | Weekly magazine Shukan Shincho runs a Kuchisake-onna feature | Continued media amplification at the peak of the panic |
+| 1979-06-01 | Peak of the Kuchisake-onna panic; Japanese schools and parents organise escorted walking groups | Documented behavioural impact on Japanese society |
+| 2004-01-01 | Reported revival of the legend in South Korea | Cross-border transmission of the modern legend |
+| 2007-01-01 | Release of Japanese horror film 'Carved: The Slit-Mouthed Woman' (Kuchisake-onna), directed by Kōji Shiraishi | First major theatrical Kuchisake-onna film since the panic era |
+
+---
+## Notable Sightings
+
+### Yaotsu rumour, Gifu Prefecture ⭐
+> **Date**: 1978-12-01  
+> **Location**: Town of Yaotsu, Gifu Prefecture  
+> **Witnesses**: 1 (Local farming-family elder (per 1979 newspaper account))  
+A rumour from a farming family in Yaotsu, Gifu Prefecture, described an elderly woman seeing a young woman with a slit mouth standing in the corner of the garden. The local newspaper printed the account, and the legend spread through schoolchildren in the area before crossing the prefecture and the country.
+**Credibility**: low — Earliest documented seed of the modern Kuchisake-onna legend.
+**Sources**: Wikipedia: Kuchisake-onna
 
 ---
 
-## Etymology & Names
-
-### Primary Name
-- **Kuchisake-onna** (口裂け女) — From Japanese 'kuchi' (口, mouth), 'sake' (裂け, slit/torn), and 'onna' (女, woman). Literally "slit-mouthed woman."
-
-### Alternative Names
-
-| Name | Language | Meaning |
-|------|----------|---------|
-| Slit-Mouthed Woman | English | Direct translation |
-| Kuchisake | Japanese | Shortened form |
-
-**Pronunciation**: koo-chee-sah-keh own-nah
+### Nationwide Japanese school-route panic ⭐
+> **Date**: 1979-06-01  
+> **Location**: Across Japan, with concentration in Gifu, Aichi and surrounding prefectures  
+> **Witnesses**: 0 (Parents, Schools, Local police)  
+Through spring and early summer 1979, rumours of Kuchisake-onna sightings spread through Japan, generating sufficient public alarm that children were widely accompanied to and from school by adults. The rumours were treated by Japanese newspapers as a social phenomenon rather than a documented stalker.
+**Credibility**: unverified — Classic case of an urban legend producing measurable real-world behaviour.
+**Sources**: Wikipedia: Kuchisake-onna
 
 ---
 
-## Classification
 
-### Taxonomy
-```
-Category: URBAN_LEGEND
-├── Type: Entity Spirit
-├── Subtype: Modern Japanese Folklore
-└── Variant: Contemporary Urban Legend (1970s+)
-```
+## Evidence
 
-### Related Phenomena
+### Documentary
 
-| Phenomenon | Relationship | Description |
-|------------|--------------|-------------|
-| [Futakuchi-onna](/futakuchi-onna) | Similar | Traditional yokai with mouth deformity |
-| Bloody Mary | Parallel | Western mirror-based urban legend |
-| Slenderman | Modern parallel | Internet-age urban legend |
+| Name | Date | Description | Status |
+|---|---|---|---|
+| 1979 Japanese newspaper and magazine coverage | 1979 | Articles in Gifu Nichi Nichi Shinbun (26 Jan 1979), Shukan Asahi (23 Mar 1979) and Shukan Shincho (5 Apr 1979) documenting the spread of the Kuchisake-onna rumour and the nationwide panic. | verified |
 
 ---
+## Theories & Explanations
 
-## The Encounter
+### Paranormal / Cryptozoological
 
-### Appearance
+**Onryō / yōkai interpretation** _(Shigeru Mizuki (yōkai cataloguer))_
 
-**Before Mask Removal**:
-- Beautiful or ordinary-looking woman
-- Wearing surgical mask (common in Japan)
-- Long hair (often dark)
-- Coat or traditional dress
-- Carrying large scissors or knife
+Kuchisake-onna is the vengeful spirit of a woman who was disfigured in life — by a jealous attacker, by a samurai husband, or in a botched cosmetic procedure — and who returns to mutilate the living.
 
-**After Mask Removal**:
-- Mouth slit from ear to ear
-- Grotesque permanent "smile"
-- Otherwise beautiful face creates uncanny horror
+### Skeptical
 
-### The Question
+**Modern urban legend / mass-rumour explanation** _(Folklorists studying modern Japanese urban legends)_
 
-**First Question** (mask still on):
-> "Watashi, kirei?" (わたし、きれい？)
-> "Am I beautiful?"
+The phenomenon is a 1978–1979 urban legend that grew through schoolyard transmission and amplification in Japanese newspapers and weekly magazines, with no evidence of an actual stalker. The 'sightings' constitute a documented case of media-driven moral panic targeting child safety.
 
-**Second Question** (after removing mask):
-> "Kore demo?" (これでも？)
-> "How about now?" / "Even like this?"
-
-### Response Outcomes
-
-| Your Answer | Result |
-|-------------|--------|
-| **"Yes"** (before reveal) | She removes mask, reveals slit mouth, asks again |
-| **"Yes"** (after reveal) | She follows you home and kills you |
-| **"No"** (either time) | Immediate attack, often slits your mouth to match hers |
-| **"You're average"** | ✓ Confuses her, allows escape |
-| **"So-so"** (3 times) | ✓ Allows escape |
-| **Offer pomade** | ✓ Distracts her (she's vain), chance to run |
-
-### Abilities
-
-- **Supernatural speed**: Can run up to 100 km/h (varies by version)
-- **Tracking**: Can follow victims home
-- **Compulsion**: Victims feel compelled to answer her questions
-
----
-
-## The 1979 Panic
-
-### Mass Hysteria Event
-
-In **spring/summer 1979**, Japan experienced widespread panic over kuchisake-onna:
-
-**Phenomena**:
-- Multiple reported "sightings" across Japan
-- Children terrified to walk to school alone
-- Schools implementing group escort policies
-- Parents walking children to/from school
-- Police increasing patrols in affected areas
-- National media coverage
-- Economic impact as children stayed indoors
-
-**Affected Areas**: Nationwide, particularly urban and suburban communities
-
-**Duration**: Several months of intense panic
-
-**Cultural Impact**: Became embedded in Japanese popular culture and launched global urban legend
-
-### Why 1979?
-
-**Social Context**:
-- Economic prosperity creating anxiety about materialism
-- Rising plastic surgery industry
-- Traditional vs. modern beauty standards tension
-- Childhood stranger danger fears
-- Media amplification of local rumors
-
----
-
-## Origin Theories
-
-### Possible Real-World Inspirations
-
-| Theory | Description |
-|--------|-------------|
-| **Disfigured woman** | Real woman with facial disfigurement or surgical scars |
-| **War veteran** | Woman injured in Korean War or WWII |
-| **Plastic surgery** | Modern fears about cosmetic surgery complications |
-| **Traditional yokai** | Evolution of classical Japanese supernatural folklore |
-
-### Backstory Variations
-
-**Jealous Husband**:
-Beautiful woman's husband, suspicious of her vanity and potential infidelity, slits her mouth ear-to-ear as punishment. She returns as vengeful spirit.
-
-**Surgical Accident**:
-Plastic surgery or medical procedure goes horribly wrong, disfiguring the woman who becomes vengeful spirit.
-
-**Self-Inflicted**:
-Woman obsessed with beauty descends into madness and cuts her own mouth.
-
-**Murder Victim**:
-Woman murdered by having mouth slit, returns seeking revenge.
-
----
-
-## Symbolism & Themes
-
-### Core Themes
-
-1. **Vanity and Beauty Obsession**
-   Punishment for superficial beauty standards
-
-2. **Disfigurement Horror**
-   Social rejection and fear of facial injury
-
-3. **Mask and Hidden Truth**
-   Fear of what lies beneath normal appearance
-
-4. **Superficial Judgment**
-   Dangers of judging by appearance alone
-
-5. **Stranger Danger**
-   Childhood fears of unknown adults
-
-### Psychological Elements
-
-- **Uncanny Valley**: Beautiful but wrong, creating deep unease
-- **Glasgow Smile**: Real-world gang mutilation technique
-- **Social Identity Loss**: Mask removal as loss of social face
-- **Compulsion**: Being forced to answer dangerous questions
-
----
-
-## Modern Variations
-
-### COVID-19 Era
-
-The pandemic brought renewed relevance:
-- Universal mask-wearing made concept eerily current
-- "What's under the mask?" anxiety resonated
-- New generation exposed to legend
-- Memes and social media adaptations
-
-### Multiplying Curse
-
-Some versions suggest:
-- Victims who survive become new kuchisake-onna
-- Multiple slit-mouthed women exist
-- Curse spreads like infection
-
----
-
-## Global Spread
-
-### Timeline of International Recognition
-
-| Period | Development |
-|--------|-------------|
-| **1970s-1980s** | Japan-exclusive urban legend |
-| **1990s** | First film adaptations introduce to broader Asian audience |
-| **2000s** | Internet spreads legend globally via forums, creepypasta |
-| **2007** | *Carved* film gains international horror fandom |
-| **2010s+** | YouTube, Reddit, horror gaming community adoption |
-
-### Cultural Adaptations
-
-**South Korea**: Ppalgansangma (red mask/lips) variant
-**Western Countries**: Often adapted with scarf instead of surgical mask
-**Internet**: Creepypasta, SCP Foundation, horror games
-
----
 
 ## Popular Culture
 
-### Films
-- **Carved: The Slit-Mouthed Woman** (1996) — First film adaptation
-- **Carved** (Kuchisake-onna, 2007) — Major international release
-- **Carved 2** (2008) — Sequel
-- Numerous V-Cinema and independent films
+**Literature**: Mama wa Kuchisake-onna and Kuchisake-onna Densetsu — Kanako Inuki (manga, Suspense & Horror magazine); Even If You Slit My Mouth — Akari Kajimoto (manga)
 
-### Manga & Anime
-- Various horror manga adaptations
-- Yokai Watch series
-- Horror anthology appearances
+**Film / TV**: Pom Poko (Studio Ghibli, 1994) — cameo; Kuchisake-onna (1996, dir. Teruyoshi Ishii); Carved: The Slit-Mouthed Woman / Kuchisake-onna (2007, dir. Kōji Shiraishi); Carved 2: The Scissors Massacre (2008); The Slit-Mouthed Woman 0: The Beginning (2008); Kuchisake-onna Returns (2012); Kowasugi File 01: Operation Capture the Slit-Mouthed Woman (2012); Constantine (US TV, 2014) — episode 'Danse Vaudou'
 
-### Internet Culture
-- **Creepypasta** stories and variations
-- **YouTube** horror narrations and animations
-- **Horror games** (indie and AAA)
-- **Memes** and internet folklore
+**Games**: World of Horror — 'Scissor Woman' enemy; Ghostwire: Tokyo — Kuchisake-onna-style enemy
 
-### Cultural Impact
-
-One of the most **internationally recognized Japanese urban legends**, alongside:
-- Sadako/The Ring
-- Teke Teke
-- Aka Manto
+**Other**: Recurring figure in Japanese schoolyard storytelling; Shorthand for Japanese horror tropes in international media
 
 ---
+## Research
 
-## Survival Guide
+### Researchers
 
-### If You Encounter Kuchisake-onna
+| Name | Affiliation | Contribution | Period |
+|---|---|---|---|
+| Shigeru Mizuki | Independent (manga and yōkai studies) | Catalogued Kuchisake-onna as a yōkai in his encyclopedias of Japanese supernatural beings | post-1979 |
 
-**DO**:
-- ✓ Answer "you're average" or "so-so"
-- ✓ Say "so-so" three times rapidly
-- ✓ Offer pomade or mention the word "pomade"
-- ✓ Run immediately after confusing her
-- ✓ Seek crowded areas
-
-**DON'T**:
-- ✗ Answer "yes" or "no" directly
-- ✗ Try to run without confusing her first (she's faster)
-- ✗ Look at her mouth after mask removal
-- ✗ Insult her appearance
-
-**Note**: These are urban legend "rules" with no real-world application.
+No formal research; the legend is studied chiefly by folklorists of modern Japanese urban legends and by media historians of the 1979 panic.
 
 ---
+## Sources
 
-## Comparison: Traditional Yokai vs. Modern Urban Legend
+See [SOURCES.md](SOURCES.md) for the complete bibliography.
 
-| Feature | Traditional Yokai | Kuchisake-onna |
-|---------|-------------------|----------------|
-| **Origin** | Ancient folklore | 1970s urban legend |
-| **Setting** | Rural, historical | Modern, urban |
-| **Medium** | Oral tradition, art | Mass media, internet |
-| **Evolution** | Centuries | Decades |
-| **Cultural anxiety** | Nature, death, spirits | Modernity, beauty, strangers |
 
----
+## How to Report a Sighting
 
-## Academic Perspectives
-
-### Urban Legend Studies
-
-Kuchisake-onna demonstrates classic urban legend characteristics:
-- **Contemporary setting** (modern Japan)
-- **Friend-of-a-friend** attribution
-- **Moral lesson** (vanity, judgment)
-- **Adaptability** (evolves with culture)
-- **Mass hysteria potential** (1979 panic)
-
-### Folklore Evolution
-
-Shows how traditional Japanese yokai folklore adapts to modern urban environment, addressing contemporary anxieties while maintaining supernatural framework.
+1. **GitHub Issue**: [Submit Sighting Report](../../issues/new?template=sighting_report.yml)
+2. Provide date, location, witnesses, description, conditions, and any evidence.
 
 ---
-
-## API Reference
-
-Machine-readable data is available in [`api.json`](api.json).
-
-### Data Access
-
-```javascript
-// Using WyrdnessAPI
-const wyrd = new WyrdnessAPI();
-const kuchisakeOnna = await wyrd.getPhenomenon('kuchisake-onna');
-```
-
-### Direct Access
-
-```
-Raw JSON: https://raw.githubusercontent.com/wyrdness/kuchisake-onna/main/api.json
-```
-
----
-
-## Sources & References
-
-See [SOURCES.md](SOURCES.md) for complete bibliography.
-
-### Primary Sources
-
-- Brunvand, J.H. (2001). *Encyclopedia of Urban Legends*. W. W. Norton & Company.
-- Foster, M.D. (2015). *The Book of Yokai: Mysterious Creatures of Japanese Folklore*. University of California Press.
-- Meyer, M. (2015). *The Night Parade of One Hundred Demons: A Field Guide to Japanese Yokai*.
-
----
-
 ## License
 
-- **Content**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Data**: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+Content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+Data: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)  
 
 ---
-
-<div align="center">
-
-*Part of the [Wyrdness](https://github.com/wyrdness) Paranormal Archive*
-
-[Suggest Addition](../../issues/new?template=correction.yml) • [Full API](api.json)
-
-</div>
+_Auto-generated from `api.json`. Do not edit by hand — edit `api.json` and run `make repo-docs`._
